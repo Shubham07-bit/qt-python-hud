@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/DroneHUD/">
+    <file alias="qml/main.qml">/home/shubham/Desktop/qt-python/qml/main.qml</file>
+    <file alias="qml/components/AttitudeIndicator.qml">/home/shubham/Desktop/qt-python/qml/components/AttitudeIndicator.qml</file>
+    <file alias="qml/components/CompassDisplay.qml">/home/shubham/Desktop/qt-python/qml/components/CompassDisplay.qml</file>
+    <file alias="resources/qml.qrc">/home/shubham/Desktop/qt-python/resources/qml.qrc</file>
+  </qresource>
+</RCC>
+

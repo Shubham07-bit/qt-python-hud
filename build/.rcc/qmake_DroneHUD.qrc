@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/DroneHUD">
+    <file alias="qmldir">/home/shubham/Desktop/qt-python/build/DroneHUD/qmldir</file>
+  </qresource>
+</RCC>
+

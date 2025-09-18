@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+811fa1e0b40a7834601d906a9839eb18 CMakeFiles/DroneHUD_autogen
+811fa1e0b40a7834601d906a9839eb18 CMakeFiles/DroneHUD_autogen_timestamp_deps
+6a0f54793e9292e38a64a09cbe8ecd45 DroneHUD_autogen/EWIEGA46WW/qrc_resources.cpp
+eb98602a69ec04f0c6d7ab214dc4180f DroneHUD_autogen/timestamp

@@ -1,0 +1,11 @@
+/home/shubham/Desktop/qt-python/build/CMakeFiles/DroneHUD.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/package.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/package_source.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/edit_cache.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/rebuild_cache.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/list_install_components.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/install.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/install/local.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/install/strip.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/DroneHUD_autogen_timestamp_deps.dir
+/home/shubham/Desktop/qt-python/build/CMakeFiles/DroneHUD_autogen.dir

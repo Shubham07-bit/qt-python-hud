@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-9f230130302cf857b3b0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "DroneHUD",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "DroneHUD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DroneHUD-522f6901892229f4fb68.json",
+					"name" : "DroneHUD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DroneHUD_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DroneHUD_autogen-66af1ae73a92b5768948.json",
+					"name" : "DroneHUD_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DroneHUD_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DroneHUD_autogen_timestamp_deps-96111e3f2487a88fbf63.json",
+					"name" : "DroneHUD_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/shubham/Desktop/qt-python/build",
+		"source" : "/home/shubham/Desktop/qt-python"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
